@@ -1,0 +1,1 @@
+Igra na šahovnici s črnimi in belimi krožci. 
