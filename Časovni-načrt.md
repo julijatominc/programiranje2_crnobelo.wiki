@@ -1,10 +1,10 @@
 # Časovni načrt
 
 ## 1. teden (22. 2. do 28. 2. 2016)
- -Izbira igrice
- -Postavitev repozitorija git 
- -Dodajanje ustreznih datotek v repozitorij (README.md, LICENSE.md, okviren vsebinski in časovni načrt v wikiju)
- -Načrtovanje igrice (Preigravanje igre in piljenje strategije)
+ - Izbira igrice
+ - Postavitev repozitorija git 
+ - Dodajanje ustreznih datotek v repozitorij (README.md, LICENSE.md, okviren vsebinski in časovni načrt v wikiju)
+ - Načrtovanje igrice (Preigravanje igre in piljenje strategije)
 
 ## 2. teden (29. 2. do 6. 3. 2016)
  -Dokončna izdelava vsebinskega načrta in razporeditev dela
