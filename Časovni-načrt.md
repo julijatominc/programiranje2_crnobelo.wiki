@@ -1,5 +1,3 @@
-# Časovni načrt
-
 ## 1. teden (22. 2. do 28. 2. 2016)
  - Izbira igrice
  - Postavitev repozitorija git 
