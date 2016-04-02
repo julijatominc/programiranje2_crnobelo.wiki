@@ -1,3 +1,33 @@
+## Opis aplikacije
+
+V glavnem oknu dva igralca igrata črnobelo. Vsak od igralcev je lahko človek ali računalnik. Človek vnaša poteze s klikom na polje, ki ga želi igrati.
+
+Aplikacija je vedno v enem izmed treh stanj:
+* Začetek:
++igralec izbere nasprotnika ali igralca:
+- človek - človek (default nastavitev)
+- človek - računalnik (izbiramo lahko med tremi različnimi težavnostmi: naključno, algoritem minimax, algoritem alfabeta)
+- računalnik - računalnik (pomerijo se različne težavnosti računalnika)
++igralec izbere velikost igralne plošče:
+-5x5
+-6x6
+-7x7
+-8x8
+-9x9
+* Igra - med igro so v oknu naslednji podatki:
+- trenutna pozicija
+- kdo je trenutno na potezi
+- možnost izbire namiga
+
+* Konec igre - poda zmagovalca
+
+Prehodi med stanji:
+
+*Prehod iz začetka v igro: sproži ga uporabnik, ko izbere drugega nasprotnika
+*Prehod iz igre v konec igre: sproži ga uporabniški vmesnik, ko ugotovi, da je igre konec
+*Prehod iz konec igre v začetek : sproži ga uporabnik, ko klikne nova igra
+
+
 ## Uporabniški vmesnik: 
  - Tkinter, canvas
  - Možnost shranjevanja in odpiranja iger in izbire dimenzije šahovnice
