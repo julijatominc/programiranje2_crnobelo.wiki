@@ -35,6 +35,9 @@ Aplikacija je vedno v enem izmed treh stanj:
 - Prehod iz igre v konec igre: sproži ga uporabniški vmesnik, ko ugotovi, da je igre konec
 - Prehod iz konec igre v začetek : sproži ga uporabnik, ko klikne nova igra
 
+## Struktura aplikacije
+Aplikacia je implementriana v Pythonu 3. Ima 2 dela:
+- Uporabniški vmesnik: uporablja kjižnico ([tkinter],https://wiki.python.org/moin/TkInter).
 
 ## Uporabniški vmesnik: 
  - Tkinter, canvas
