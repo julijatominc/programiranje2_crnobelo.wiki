@@ -4,7 +4,7 @@ V glavnem oknu dva igralca igrata črnobelo. Vsak od igralcev je lahko človek a
 
 Aplikacija je vedno v enem izmed treh stanj:
 
-**Začetek:**
+**_Začetek_:**
 
 1. Igralec izbere nasprotnika ali igralca:
 
@@ -20,14 +20,14 @@ Aplikacija je vedno v enem izmed treh stanj:
 - 8x8
 - 9x9
 
-**Igra - med igro so v oknu naslednji podatki:**
+**_Igra - med igro so v oknu naslednji podatki_:**
 
 - trenutna pozicija
 - kdo je trenutno na potezi
 - možnost izbire namiga
 
 
-**Konec igre - poda zmagovalca**
+**_Konec igre - poda zmagovalca_**
 
 **Prehodi med stanji:**
 
