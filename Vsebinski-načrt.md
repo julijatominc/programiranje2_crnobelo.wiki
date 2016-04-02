@@ -8,6 +8,7 @@ Aplikacija je vedno v enem izmed treh stanj:
 - človek \- človek (default nastavitev)
 - človek \- računalnik (izbiramo lahko med tremi različnimi težavnostmi: naključno, algoritem minimax, algoritem alfabeta)
 - računalnik \- računalnik (pomerijo se različne težavnosti računalnika)
+
 **igralec izbere velikost igralne plošče:
 -5x5
 -6x6
