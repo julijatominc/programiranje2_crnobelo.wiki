@@ -37,14 +37,18 @@ Aplikacija je vedno v enem izmed treh stanj:
 
 ## Struktura aplikacije
 Aplikacia je implementriana v Pythonu 3. Ima 2 dela:
-- Uporabniški vmesnik: uporablja kjižnico ([tkinter] (https://wiki.python.org/moin/TkInter)).
+- Uporabniški vmesnik: uporablja kjižnico [tkinter] (https://wiki.python.org/moin/TkInter).
+- Računalniški igralec: računalnik izbira svoje poteze z algoritmi minimax, alfa-beta rezanjem ali naključno. 
 
-## Uporabniški vmesnik: 
- - Tkinter, canvas
- - Možnost shranjevanja in odpiranja iger in izbire dimenzije šahovnice
- - Igralec se s programom sporazumeva prek table-šahovnice z NxN polji. Tabela je predstavljena z matriko
- - Ko igralec želi vstaviti krogec na želeno polje, se (če je poteza dovoljena) informacija zapiše v matriko in ga   program na canvasu nariše. V nasprotem primeru program na canvas napiše, da je bila poteza nepravilna
+## Kako zaženemo aplikacijo
+Glavni program poženemo z 
+`python3 Crnobelo.py`
 
-## Igranje računalnika: TBA
 
-## Načrtovanje strukture programa: TBA 
+## Razredi
+Razredi so razporejeni v tri datoteke. 
+V datoteki `Crnobelo.py`se nahaja grafični vmesnik.
+V datoteki `Igralci.py` se nahajajo vse vrste igralcev.
+V datoteki `Tabla.py` se nahaja logika igre.
+
+###Razred ``
