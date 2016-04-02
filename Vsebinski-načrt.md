@@ -4,12 +4,15 @@ V glavnem oknu dva igralca igrata črnobelo. Vsak od igralcev je lahko človek a
 
 Aplikacija je vedno v enem izmed treh stanj:
 1. Začetek:
+
 **igralec izbere nasprotnika ali igralca:**
+
 - človek \- človek (default nastavitev)
 - človek \- računalnik (izbiramo lahko med tremi različnimi težavnostmi: naključno, algoritem minimax, algoritem alfabeta)
 - računalnik \- računalnik (pomerijo se različne težavnosti računalnika)
 
-**igralec izbere velikost igralne plošče:
+**igralec izbere velikost igralne plošče:**
+
 -5x5
 -6x6
 -7x7
