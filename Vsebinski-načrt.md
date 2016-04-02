@@ -21,9 +21,11 @@ Aplikacija je vedno v enem izmed treh stanj:
 - 9x9
 
 2. Igra - med igro so v oknu naslednji podatki:
+
 - trenutna pozicija
 - kdo je trenutno na potezi
 - možnost izbire namiga
+
 
 3. Konec igre - poda zmagovalca
 
