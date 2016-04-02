@@ -3,6 +3,7 @@
 V glavnem oknu dva igralca igrata črnobelo. Vsak od igralcev je lahko človek ali računalnik. Človek vnaša poteze s klikom na polje, ki ga želi igrati.
 
 Aplikacija je vedno v enem izmed treh stanj:
+
 1. Začetek:
 
 **igralec izbere nasprotnika ali igralca:**
@@ -13,11 +14,12 @@ Aplikacija je vedno v enem izmed treh stanj:
 
 **igralec izbere velikost igralne plošče:**
 
--5x5
--6x6
--7x7
--8x8
--9x9
+- 5x5
+- 6x6
+- 7x7
+- 8x8
+- 9x9
+
 2. Igra - med igro so v oknu naslednji podatki:
 - trenutna pozicija
 - kdo je trenutno na potezi
