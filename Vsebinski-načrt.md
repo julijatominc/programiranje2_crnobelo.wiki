@@ -4,15 +4,15 @@ V glavnem oknu dva igralca igrata črnobelo. Vsak od igralcev je lahko človek a
 
 Aplikacija je vedno v enem izmed treh stanj:
 
-1. Začetek:
+**Začetek:**
 
-**igralec izbere nasprotnika ali igralca:**
+1. Igralec izbere nasprotnika ali igralca:
 
 - človek \- človek (default nastavitev)
 - človek \- računalnik (izbiramo lahko med tremi različnimi težavnostmi: naključno, algoritem minimax, algoritem alfabeta)
 - računalnik \- računalnik (pomerijo se različne težavnosti računalnika)
 
-**igralec izbere velikost igralne plošče:**
+2. Igralec izbere velikost igralne plošče:
 
 - 5x5
 - 6x6
@@ -20,20 +20,20 @@ Aplikacija je vedno v enem izmed treh stanj:
 - 8x8
 - 9x9
 
-2. Igra - med igro so v oknu naslednji podatki:
+**Igra - med igro so v oknu naslednji podatki:**
 
 - trenutna pozicija
 - kdo je trenutno na potezi
 - možnost izbire namiga
 
 
-3. Konec igre - poda zmagovalca
+**Konec igre - poda zmagovalca**
 
-Prehodi med stanji:
+**Prehodi med stanji:**
 
-*Prehod iz začetka v igro: sproži ga uporabnik, ko izbere drugega nasprotnika
-*Prehod iz igre v konec igre: sproži ga uporabniški vmesnik, ko ugotovi, da je igre konec
-*Prehod iz konec igre v začetek : sproži ga uporabnik, ko klikne nova igra
+- Prehod iz začetka v igro: sproži ga uporabnik, ko izbere drugega nasprotnika
+- Prehod iz igre v konec igre: sproži ga uporabniški vmesnik, ko ugotovi, da je igre konec
+- Prehod iz konec igre v začetek : sproži ga uporabnik, ko klikne nova igra
 
 
 ## Uporabniški vmesnik: 
