@@ -37,7 +37,7 @@ Aplikacija je vedno v enem izmed treh stanj:
 
 ## Struktura aplikacije
 Aplikacia je implementriana v Pythonu 3. Ima 2 dela:
-- Uporabniški vmesnik: uporablja kjižnico ([tkinter] https://wiki.python.org/moin/TkInter).
+- Uporabniški vmesnik: uporablja kjižnico ([tkinter] (https://wiki.python.org/moin/TkInter)).
 
 ## Uporabniški vmesnik: 
  - Tkinter, canvas
