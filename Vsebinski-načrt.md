@@ -20,6 +20,8 @@ Aplikacija je vedno v enem izmed treh stanj:
 - 8x8
 - 9x9
 
+Izbere lahko tudi barvo ozadja in vklopi ali izklopi zvok.
+
 **_Igra - med igro so v oknu naslednji podatki_:**
 
 - trenutna pozicija
