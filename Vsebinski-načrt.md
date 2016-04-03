@@ -26,7 +26,6 @@ Aplikacija je vedno v enem izmed treh stanj:
 - kdo je trenutno na potezi
 - možnost izbire namiga
 
-
 **_Konec igre - poda zmagovalca_**
 
 **Prehodi med stanji:**
