@@ -65,6 +65,7 @@ V razredu Crnobelo je definiran uporabniški vmesnik. Definirane so naslednje me
 - `odpri(self)`: odpre igro iz tekstovne datoteke
 - `prekini_igralce(self)`: prekine igralca
 - `zvok(self, bool)`: izklopi zvok
+
 ### Razred `Tabla`
 V razredu Tabla je definirana logika igre. Definirane so naslednje metode:
 - `dovoljeno(self, x, y)`: preveri, če je poteza (x,y) dovoljena
@@ -81,6 +82,7 @@ V Igralcih so različne vrste razredov, vsak za svojega igralca. Vsak ima nasled
 - `__init__(self, Crnobelo)`: konstruktorju podamo objekt Crnobelo, s katerim lahko dostopa do uporabniškega vmesnika in stanja igre
 - `igraj(self)`: igra potezo
 - `klik(self, event)`: deluje, če je igralec na potezi in je uporabnik kliknil na polje (x,y)(=event) na plošči.
+
 ### Razred `Minimax`
 Igralec računalnik, ki igra z metodo minimax.
 
