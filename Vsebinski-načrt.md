@@ -47,8 +47,11 @@ Glavni program poženemo z
 
 ## Razredi
 Razredi so razporejeni v tri datoteke. 
+
 V datoteki `Crnobelo.py`se nahaja grafični vmesnik.
+
 V datoteki `Igralci.py` se nahajajo vse vrste igralcev.
+
 V datoteki `Tabla.py` se nahaja logika igre.
 
 ###Razred ``
