@@ -12,7 +12,7 @@ Aplikacija je vedno v enem izmed treh stanj:
 - človek \- računalnik (izbiramo lahko med tremi različnimi težavnostmi: naključno, algoritem minimax, algoritem alfabeta)
 - računalnik \- računalnik (pomerijo se različne težavnosti računalnika)
 
-1. Igralec izbere velikost igralne plošče:
+2. Igralec izbere velikost igralne plošče:
 
 - 5x5
 - 6x6
