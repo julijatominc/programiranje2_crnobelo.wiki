@@ -6,13 +6,13 @@ Aplikacija je vedno v enem izmed treh stanj:
 
 **_Začetek_:**
 
-1. Igralec izbere nasprotnika ali igralca:
+1 Igralec izbere nasprotnika ali igralca:
 
 - človek \- človek (default nastavitev)
 - človek \- računalnik (izbiramo lahko med tremi različnimi težavnostmi: naključno, algoritem minimax, algoritem alfabeta)
 - računalnik \- računalnik (pomerijo se različne težavnosti računalnika)
 
-2. Igralec izbere velikost igralne plošče:
+2 Igralec izbere velikost igralne plošče:
 
 - 5x5
 - 6x6
