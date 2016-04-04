@@ -76,7 +76,7 @@ V razredu Tabla je definirana logika igre. Definirane so naslednje metode:
 - `razveljavi(self)`: razveljavi potezo in se vrne v prejšnje stanje
 - `veljavne_poteze(self)`: vrne seznam veljavnih potez
 - `spremeni_matriko(self, x, y, n)`: določi možne poteze za (x,y) v matriki
-- `povleci_potezo(self, (x,y))`: shrani potezo (x,y) v matriko
+- `povleci_potezo(self, (x,y))`: ob izpolnjenih pogojih pokliče spremeni_matriko(self, x, y, n) in shrani_pozicijo(self).
 
 ## Igralci
 V Igralcih so različne vrste razredov, vsak za svojega igralca. Vsak ima naslednje metode:
